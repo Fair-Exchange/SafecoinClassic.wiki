@@ -32,7 +32,7 @@ Equihash based coins are taking currently 240 confirmations (between 4-6 hours) 
 
 ### How can I withdraw coins from the exchange?
 
-Navigate to the Funds Page and select "Withdraw" next to the Currency you would like to withdraw Coins for. Follow the Instructions on the same Page to complete your withdrawal.
+Navigate to the Funds Page and select "Withdraw" next to the Currency you would like to withdraw. Follow the instructions on the same Page to complete your withdrawal.
 
 ### What does “withdrawals are processed manually” mean?
 
