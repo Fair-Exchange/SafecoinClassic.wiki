@@ -8,6 +8,8 @@ We require 2fa security on every account and withdrawals are currently done manu
 
 ***Deposits for Equihash coins are 240 confirmations as of 6/7/2018 due to ongoing Equihash attacks.
 
+Please visit our [Discord](https://discord.gg/vQgYGJz) community, channel #safetrade for more information or help.
+
 ### With SafeCoin as the dominant trading pair, we have:
 
 * SAFE/BTC
@@ -17,4 +19,4 @@ We require 2fa security on every account and withdrawals are currently done manu
 * ZEN/SAFE
 * SAFE/FSC
 
-New coins are added by community vote on https://vote.safe.trade. Each vote costs one Safecoin, with votes carrying over after the voting round ends.
+New coins are added by community vote on https://vote.safe.trade. Each vote costs one Safecoin, with votes carrying over after the voting round ends so no vote is wasted.
