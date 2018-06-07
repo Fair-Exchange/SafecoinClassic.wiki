@@ -5,7 +5,6 @@ We currently have GUI & Console Wallets for Windows, Mac and Linux/Ubuntu. But a
 <https://wallet.safecoin.org> <<--- *Web Wallet*
 
 ### How Do I Update My Windows Wallet?
-<https://github.com/Fair-Exchange/safewallet/releases>
 To upgrade to the new version please follow the guide, and note that there are 2 folders. One named "**safecoin**" and another "**safewallet**".<br>
 **#** Backup/Copy **wallet.dat** from "*C:\Users\Your-Windows-Username\AppData\Roaming\Safecoin*" to a safe location<br>
 **#** Delete the 2 folders named "**safecoin**" and "**safewallet**" in "*C:\Users\Your-Windows-Username\AppData\Roaming*" <br>
