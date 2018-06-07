@@ -5,12 +5,14 @@ We currently have GUI & Console Wallets for Windows, Mac and Linux/Ubuntu. But a
 <https://wallet.safecoin.org> <<--- *Web Wallet*
 
 ### How Do I Update My Windows Wallet?
-To upgrade to the new version please follow the guide, and note that there are 2 folders. One named "**safecoin**" and another "**safewallet**".<br>
+If you have Version 0.27x you can just replace it with the new.
+However, if you have 0.26 or older version please follow the guide, and note that there are 2 folders. One named "**safecoin**" and another "**safewallet**".<br>
 **#** Backup/Copy **wallet.dat** from "*C:\Users\Your-Windows-Username\AppData\Roaming\Safecoin*" to a safe location<br>
 **#** Delete the 2 folders named "**safecoin**" and "**safewallet**" in "*C:\Users\Your-Windows-Username\AppData\Roaming*" <br>
 **#** [Download](https://github.com/Fair-Exchange/safewallet/releases) and extract the new wallet to where you want it to be (for instance a folder on the Desktop for easy access). <br>
 **#** Open the folder you just extracted and right-click **Safewallet.exe** and choose "Run as Administrator" <br>
 **#** Once the wallet is fully synced, Close it and replace the **wallet.dat** located at "*C:\Users\Your-Windows-Username\AppData\Roaming\Safecoin*" with your backup. You can now use the wallet as usual.
+
  
 ### How Do I Backup My Wallet And Private Keys?
 **KEY's:** Start the wallet and let it sync, then go to the Receive tab and click the "..." next to each address in the list and select "Copy Priv Key (WIF)". Paste each key into a Text document and save it/print to a couple of places for safekeeping.<br>
