@@ -8,7 +8,7 @@ We require 2fa security on every account and withdrawals are currently done manu
 
 ***Deposits for Equihash coins are 240 confirmations as of 6/7/2018 due to ongoing Equihash attacks.
 
-Please visit our [Discord](https://discord.gg/vQgYGJz) community, channel #safetrade for more information or help.
+Please visit our [Discord](https://discord.gg/vQgYGJz) community, channel **#safetrade** for more information or help.
 
 ### With SafeCoin as the dominant trading pair, we have:
 
