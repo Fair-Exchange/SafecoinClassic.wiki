@@ -1,6 +1,6 @@
 
 ### Where Can I Get A Wallet?
-We currently have GUI & Console Wallets for Windows, Mac and Linux/Ubuntu. But also a Webwallet for simpler tasks and easy access.
+We currently have GUI & Console Wallets for Windows, Mac and Linux/Ubuntu. But also a Webwallet for simpler tasks and easy access.<br>
 <https://safecoin.org/wallets> <<--- *GUI and Console Wallets*<br>
 <https://wallet.safecoin.org> <<--- *Web Wallet*
 
