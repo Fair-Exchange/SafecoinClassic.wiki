@@ -4,11 +4,13 @@
 
 There are alternatives to Google 2-Step Verification which is used by default. One is [Yandex.Key](https://play.google.com/store/apps/details?id=ru.yandex.key), another is [Authy](https://authy.com/).
 
-For those without a Smartphone, here are two Browser Plugins for Firefox and Chrome: 
+For those without a Smartphone, here are two Browser Plugins for Firefox and Chrome.
  
-Authenticator for Chrome: https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai  
+Authenticator for Chrome:  
+https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai  
 
-Authenticator for Firefox: https://github.com/Authenticator-Extension/Authenticator/releases
+Authenticator for Firefox:  
+https://github.com/Authenticator-Extension/Authenticator/releases
 
 There are of course other options but these are tested and will get you started.
 
