@@ -20,7 +20,7 @@ This is currently possible by requesting assistance in our [Discord](https://dis
 
 ### How can I deposit to the exchange?
 
-Navigate to the Funds page and select "Deposit" next to the currency you would like to deposit coins for.
+Navigate to the Funds page and select "Deposit" next to the currency you would like to deposit.
 Follow the instructions on the same page to use your new deposit address and complete your first deposit.
 
 ### How long does it take until I can use the deposited coins?
