@@ -6,7 +6,7 @@ Currently in beta with multiple trading pairs, it will be combined with Fair.Exc
 
 We require 2fa security on every account and withdrawals are currently done manually three times per day during the beta phase.
 
-***Deposits for Equihash coins are 240 confirmations as of 6/7/2018 due to ongoing Equihash attacks.
+***Deposits for Equihash coins are 240 confirmations (approx. 6 hours) as of 6/7/2018 due to ongoing Equihash attacks.
 
 Please visit our [Discord](https://discord.gg/vQgYGJz) community, channel **#safetrade** for more information or help.
 
