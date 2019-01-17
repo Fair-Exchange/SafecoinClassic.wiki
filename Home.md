@@ -1,6 +1,6 @@
-# Thanks for visiting the SafeCoin Wiki!
+# Visit the Wiki-pages [Here](https://github.com/Fair-Exchange/safecoinwiki/wiki)!
 
-Here you will find resources and references for SafeCoin.
+[Here](https://github.com/Fair-Exchange/safecoinwiki/wiki) you will find resources and references for SafeCoin.
 
 Feel free to join our growing community on [discord](https://discord.gg/wvteEF3)!
 
